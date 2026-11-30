@@ -1,30 +1,38 @@
 # Chuck McMahon
 
-**Founder of Asterion | Building CROS, the Customer Revenue Operating System**
+**Founder & CEO of Asterion | Building a New Operating System for Business**
 
-I've spent more than 24 years building and leading customer-facing organizations in B2B SaaS. My work spans Customer Success, Customer Experience, Revenue Operations, retention, expansion, and the economics of serving customers.
+I've spent more than two decades developing and applying the operating intelligence we are now building into software. Combining that experience with formal AI education and multiple AI [certifications](https://www.dgbadge.com/certified/member/2589503136) gave rise to Adaptive Execution™.
 
-Across those environments, I kept encountering the same problem: companies have more information about their customers, but the decisions and actions that produce customer revenue still depend heavily on individual judgment and follow-through. I'm building Asterion to make that execution more systematic, consistent, and scalable.
+I didn't discover AI and go looking for a problem to solve. I've spent decades working to solve a problem, and AI finally makes the solution possible at scale.
 
 ## What I'm building
 
-**CROS** is a Customer Revenue Operating System for B2B SaaS. It is designed to turn customer and business signals into prioritized decisions and coordinated action, then learn from the results to improve retention, expansion, and cost-to-serve.
+Asterion is building a new operating system for business, connecting business objectives, intelligence, decisions and execution across an organization.
 
-CROS is built on **Adaptive Execution**, Asterion's architecture for determining what matters, deciding what should happen next, coordinating the appropriate people and technology, and improving through learning.
+Our foundational architecture, Adaptive Execution™, starts with the unique business intent of each company, not a predetermined course of action.
 
-## My role in the build
+**Adaptive Execution is staying true to the objective while knowing when to adjust the approach.**
 
-I lead product direction, customer discovery, operating logic, prioritization, and acceptance of the product's behavior. I use AI-assisted development to translate that domain knowledge into working software, with GitHub supporting the development process.
+We're designing the operating system to:
 
-My current focus is the CROS MVP and a Deployment Portal that helps coordinate implementation, information requests, responsibilities, and decisions. The build is guided by practical validation: useful signals, sound recommendations, leader visibility, improved outcomes, and a learning loop.
+- Interpret changing circumstances in the context of business objectives.
+- Optimize priorities, processes and resource assignments within established business controls.
+- Coordinate execution across departmental boundaries.
+- Learn each company's unique formula for success while advancing our foundational intelligence as AI evolves.
 
-## How I approach the work
+Rather than adding AI to an established software architecture, we're building intelligence and adaptability into its foundation.
 
-- Start with the customer and business outcome.
-- Understand the decisions and constraints behind that outcome.
-- Build the smallest useful capability, test it, and learn.
-- Use AI to increase execution capacity while retaining founder accountability for product decisions.
+## How I'm building it
 
-I'm interested in conversations with B2B SaaS leaders, potential design partners, and people building practical AI-enabled operating systems.
+I lead product design, architecture, operating logic, development priorities and product acceptance. I use AI-assisted development to translate accumulated business intelligence into working software.
 
-**Contact:** [chuck@asterion.software](mailto:chuck@asterion.software)
+Our development approach emphasizes adaptability, extensibility, customer control, security and continuous improvement. We're progressively developing capabilities that deliver value to individuals and teams while building toward an integrated operating environment for entire businesses.
+
+## Why it matters
+
+**Our ambition is to change the way businesses work.**
+
+*Your system should not succeed because of your people. Your people should succeed because of your system.*
+
+[Website](https://asterion.software) | [Contact](mailto:chuck@asterion.software)
